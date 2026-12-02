@@ -18,6 +18,8 @@ class Cell:
   xVacs=[]
   yVacs=[]
   offset=0
+  def __init__(self,ic):
+    self.initConc = ic
 
 def main():
   TOO_SMALL = 0.000000000000001
@@ -33,6 +35,7 @@ def main():
   measureTime="MTIME"
   wallPixelSize = 0
   wallInitConc = 1.
+  initConcDefault = 10.
   PinDefault = 20. 
   PbgDefault = 1. 
   Qdefault = 0. 
@@ -67,6 +70,13 @@ def main():
       adjustIntersections=int(ll[1])
     elif ll[0] == "removeFakeWalls":
       removeFakeWalls=int(ll[1])
+    elif ll[0] == "initConc":
+      try:
+        initConcDefault=float(ll[1])
+        print initConcDefault, "initConc"
+      except:
+        initConcDefault=ll[1]
+        print initConcDefault, "initConc; this value is incompatible with concRefType"
     elif ll[0] == "concRefType":
       concRefType=int(ll[1])
       print concRefType, "concRefType"
@@ -117,7 +127,7 @@ def main():
         for i in range(2, len(ll)):
           if ll[i] == "cell":
             iCell += 1
-            cells.append(Cell())
+            cells.append(Cell(initConcDefault))
           elif ll[i] == "t" or ll[i] == "type":
             cells[-1].type=int(ll[i+1])
             if adjustIntersections:
@@ -264,7 +274,15 @@ def main():
           elif ll[i] == "nVw" or ll[i] == "nVx": 
             cells[-1].nVacX=int(ll[i+1])
           elif ll[i] == "c":
-            cells[-1].initConc=float(ll[i+1])
+            try: 
+              cells[-1].initConc=float(ll[i+1])
+            except:
+              print "initConc not a float: %s" % ll[i+1]
+              if not concRefType:  
+                cells[-1].initConc=(ll[i+1])
+              else:
+                print "aborting"
+                return
           elif ll[i] == "o" or ll[i] == "offset" and iCell == 1: # offset only for the first cell type!
             cells[-1].offset=float(ll[i+1])
         for cc in range(iCell):    
@@ -472,6 +490,7 @@ def main():
               pass
           if cellCount == 0:
             grid[i][j] = 0
+            iConc[i][j] = 0
   if adjustIntersections:
     nY=[-1,0,1,0] # N, E, S, W
     nX=[0,1,0,-1]
