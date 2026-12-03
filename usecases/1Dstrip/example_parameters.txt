@@ -1,7 +1,7 @@
 outputDir	[[output dir name]]
 initConcFileName	midGridLong_5x10406.conc
-idFileName	midGridLong_5x10406.id
-nCells	14
+typeFileName	midGridLong_5x10406.id
+nCellTypes	14
 xSize	5
 ySize	10406
 pointLength	1
@@ -24,12 +24,3 @@ cell	11	0	0	0	0	0	0	0.1	0	0	10	0
 cell	12	0	0	0	0	0	0	0.1	10	0	10	0
 cell	13	0	0	0	0	0	0.2	0.1	10	0	10	0
 cell	14	0	0	0	0	0	0	0.1	10	0	0	0
-cell	15	0	0	0	0	0	0	0	0	0	0	0
-cell	16	0	0	0	0	0	0	0	0	0	0	0
-cell	17	0	0	0	0	0	0	0	0	0	0	0
-cell	18	0	0	0	0	0	0	0	0	0	0	0
-cell	19	0	0	0	0	0	0	0	0	0	0	0
-cell	20	0	0	0	0	0	0	0	0	0	0	0
-cell	21	0	0	0	0	0	0	0	0	0	0	0
-cell	22	0	0	0	0	0	0	0	0	0	0	0
-cell	23	0	0	0	0	0	0	0	0	0	0	0
