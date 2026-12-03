@@ -1,0 +1,25 @@
+outputDir	[[output dir name]]
+initConcFileName	1D_dead_noSide100_5x1581.conc
+typeFileName	1D_dead_noSide100_5x1581.id
+nCellTypes	13
+xSize	5
+ySize	1581
+pointLength	2
+wallThickness	0.2
+timeStep	0.5
+stopTime	72000
+measureTime	30
+diffusionType	ADIpenta
+saturatingTransport	0
+Pin_diffusion	4
+Pout_diffusion	0.004
+Km_in	3
+Km_out	10
+useSkipList	1
+D	300
+Dwall	300
+decayRateWall	0
+cell	10	1	2	3	4	5	6	7	8	9	10	11
+cell	11	20	0	0	20	0	0	1e-05	0	0	10	0
+cell	12	20	0	0	20	0	0	1e-05	10	0	10	0
+cell	13	20	0	0	0	0	0	1e-05	10	0	0	0
