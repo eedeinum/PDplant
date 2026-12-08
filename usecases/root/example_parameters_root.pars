@@ -1,0 +1,80 @@
+outputDir	[[ dir name pvb_PD_fullLength_lask08_1D0_6h-10min_H0.1_V0.1_C0.1_Hv0.1_Vv0.1_prodC0_decay0.00005 ]]
+initConcFileName		fullLength_RealAth3_95x1420.conc
+typeFileName	PDfullLength_RealAth3_QC_95x1420.id
+nCellTypes	64
+xSize	95
+ySize	1420
+pointLength	2
+wallThickness	1
+timeStep	1
+stopTime	21600
+measureTime	600
+measureCellPars	0
+diffusionType	ADIpenta
+useSkipList	0
+PinSensitivityP	4
+PoutSensitivityP	2
+PinSensitivityConc	0.5
+PoutSensitivityConc	0.5
+updateRatePin	0
+updateRatePout	0
+PinBase	0
+PoutBase	0
+D	300
+Dwall	44
+decayRateWall		0
+cell	10	1	2	3	4	5	6	7	8	9	10	11
+cell	11	20	5	5	1	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	12	20	5	5	1	5	0	5e-05	0.1	0.1	0.1	0.1
+cell	13	1	2	3	4	5	6	7	8	9	10	11
+cell	14	1	2	3	4	5	6	7	8	9	10	11
+cell	15	1	2	3	4	5	6	7	8	9	10	11
+cell	16	1	2	3	4	5	6	7	8	9	10	11
+cell	17	20	5	5	5	5	0	5e-05	0.1	0.1	0.1	0.1
+cell	18	20	1	1	20	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	19	20	5	5	5	5	0	5e-05	0.1	0.1	0.1	0.1
+cell	20	1	2	3	4	5	6	7	8	9	10	11
+cell	21	1	2	3	4	5	6	7	8	9	10	11
+cell	22	1	2	3	4	5	6	7	8	9	10	11
+cell	23	1	2	3	4	5	6	7	8	9	10	11
+cell	24	20	5	5	1	5	0	5e-05	0.1	0.1	0.1	0.1
+cell	25	20	5	1	1	5	0	5e-05	0.1	0.1	0.1	0.1
+cell	26	20	20	5	1	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	27	20	20	5	1	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	28	1	2	3	4	5	6	7	8	9	10	11
+cell	29	1	2	3	4	5	6	7	8	9	10	11
+cell	30	1	2	3	4	5	6	7	8	9	10	11
+cell	31	1	2	3	4	5	6	7	8	9	10	11
+cell	32	20	1	20	20	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	33	20	1	1	20	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	34	20	1	1	20	20	0	5e-05	0.1	0.1	0.1	0.1
+cell	35	1	2	3	4	5	6	7	8	9	10	11
+cell	36	1	2	3	4	5	6	7	8	9	10	11
+cell	37	1	2	3	4	5	6	7	8	9	10	11
+cell	38	1	2	3	4	5	6	7	8	9	10	11
+cell	39	20	20	1	1	5	0	5e-05	0.1	0.1	0.1	0.1
+cell	40	20	20	1	1	5	0	5e-05	0.1	0.1	0.1	0.1
+cell	41	20	20	5	1	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	42	20	1	5	20	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	43	1	2	3	4	5	6	7	8	9	10	11
+cell	44	1	2	3	4	5	6	7	8	9	10	11
+cell	45	1	2	3	4	5	6	7	8	9	10	11
+cell	46	1	2	3	4	5	6	7	8	9	10	11
+cell	47	20	1	20	20	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	48	20	1	1	20	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	49	20	1	1	20	20	0	5e-05	0.1	0.1	0.1	0.1
+cell	50	1	2	3	4	5	6	7	8	9	10	11
+cell	51	1	2	3	4	5	6	7	8	9	10	11
+cell	52	1	2	3	4	5	6	7	8	9	10	11
+cell	53	1	2	3	4	5	6	7	8	9	10	11
+cell	54	20	1	1	20	5	0	5e-05	0.1	0.1	0.1	0.1
+cell	55	20	20	1	1	5	0	5e-05	0.1	0.1	0.1	0.1
+cell	56	20	20	20	20	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	57	20	20	20	1	1	0	5e-05	0.1	0.1	0	0
+cell	58	20	20	20	20	20	0	5e-05	0.1	0.1	0.1	0.1
+cell	59	20	20	20	1	20	0	5e-05	0.1	0.1	0	0.1
+cell	60	20	20	1	20	20	0	5e-05	0.1	0.1	0.1	0.1
+cell	61	20	20	1	1	20	0	5e-05	0.1	0	0	0.1
+cell	62	20	20	20	20	1	0	5e-05	0.1	0.1	0.1	0.1
+cell	63	20	20	20	20	20	0	5e-05	0.1	0.1	0.1	0.1
+cell	64	20	20	1	20	20	0	5e-05	0.1	0.1	0.1	0.1
