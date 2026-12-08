@@ -12,5 +12,12 @@ Multiple transported substances can be added in different layers. For example, s
 After compilation, code can be run from the command line with the name of a parameter file as an input. It reads initial concentration and pixel IDs from separate files, that must match dimensions given in the parameter file.
 Templates for such files can be created with the python script "gridwriter_words_pd.py". Sometimes, minor editing of the result at the boundaries is necessary to obtain the desired boundary conditions at the "top" and "bottom" of the tissue matrix. The script allows for the specification of parameter values with user defined words, which can later be filled in with a batch script. 
 
+# Note on parameter files
+Parameter files contain a number of global parameters, typically with the format [parameter name] [tab] [value], followed by a list of cell type / cell ID specific parameters. The latter have the following structure:
 
+cell	[cell type/id number]	[Peff_North] [Peff_East] [Peff_South] [Peff_West]	[Production rate]	[Decay rate]	[targetQ_North] [targetQ_East]	[targetQ_South]	[targetQ_West]	
 
+For example: 
+cell	12	20	5	5	1	5	0	5e-05	10	10	10	10
+
+Grid size inf cell type/id file and initial concentration file must match and must be specified using xSize and ySize. The number of the last cell type/id must match the nCellTypes / nCellIDs parameter, respectively. 
