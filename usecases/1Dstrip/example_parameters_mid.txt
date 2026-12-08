@@ -11,6 +11,9 @@ stopTime	1800
 measureTime	10
 diffusionType	ADIpenta
 saturatingTransport	0
+updateRatePin	0
+updateRatePout	0
+decayRateWall	0
 Pin_diffusion	4
 Pout_diffusion	0.004
 Km_in	3
