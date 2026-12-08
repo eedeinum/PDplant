@@ -1,0 +1,33 @@
+outputDir	[[dir name 1midShifted_30x100-101x10_noFlux_ADIpenta_p0_q10_D300-300_P0.002_d0.001_T3600-600-1]]
+initConcFileName	1midShifted_30x100-101x10_noFlux_607x3112.conc
+typeFileName	1midShifted_30x100-101x10_noFlux_607x3112.id
+nCellTypes	12
+xSize	607
+ySize	3112
+pointLength	2
+wallThickness	0.2
+timeStep	1
+stopTime	3600
+measureTime	600
+diffusionType	ADIpenta
+saturatingTransport	0
+Pin_diffusion	4
+Pout_diffusion	0.004
+Km_in	3
+Km_out	10
+useSkipList	0
+D	300
+Dwall	300
+decayRateWall	0
+cell	10	1	2	3	4	5	6	7	8	9	10	11
+cell	11	0	0	0	0	0	0.002	0.001	10	10	10	10
+cell	12	0	0	0	0	0	0	0.001	10	10	10	10
+cell	13	0	0	0	0	0	0	0	0	0	0	0
+cell	14	0	0	0	0	0	0	0	0	0	0	0
+cell	15	0	0	0	0	0	0	0	0	0	0	0
+cell	16	0	0	0	0	0	0	0	0	0	0	0
+cell	17	0	0	0	0	0	0	0	0	0	0	0
+cell	18	0	0	0	0	0	0	0	0	0	0	0
+cell	19	0	0	0	0	0	0	0	0	0	0	0
+cell	20	0	0	0	0	0	0	0	0	0	0	0
+cell	21	0	0	0	0	0	0	0	0	0	0	0
